@@ -1,0 +1,16 @@
+{
+  "chapters": [
+    {
+      "name": "Chapter 1",
+      "subchapters": ["Intro", "Basics", "Examples"]
+    },
+    {
+      "name": "Chapter 2",
+      "subchapters": ["Concept A", "Concept B"]
+    },
+    {
+      "name": "Chapter 3",
+      "subchapters": ["Advanced 1", "Advanced 2", "Advanced 3"]
+    }
+  ]
+}
